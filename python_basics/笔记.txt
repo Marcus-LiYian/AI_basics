@@ -274,7 +274,7 @@ d.clear()，作用是清空字典中的所有键值对，无返回值。
 它是一个可迭代对象，但由于没有下标，所以不能使用while循环直接遍历，只能使用for循环进行遍历。
 
 100、items方法用于获取字典中所有的键值对：result=d.items()。
-返回值result是一种叫做dict_items的容器，且元素为对应每个键值对的元组，元组中第一个元素为键，第二个元素为值。
+返回值result是一种叫做dict_items的容器，且元素为元组，对应字典d的每个键值对，元组中第一个元素为键，第二个元素为值。
 它是一个可迭代对象，但由于没有下标，所以不能使用while循环直接遍历，只能使用for循环进行遍历。
 
 101、dict_keys、dict_values、dict_items这三种容器都可以通过内置的list()函数转换为列表，从而可以使用列表相关的操作。
@@ -282,3 +282,5 @@ d.clear()，作用是清空字典中的所有键值对，无返回值。
 result=list(d.keys())
 result=list(d.values())
 result=list(d.items())
+
+102、
